@@ -1,0 +1,9 @@
+/* Styles for the mouse trail script (credit: falldowngoboone, https://codepen.io/falldowngoboone/pen/PwzPYv) */
+.trail { /* className for the trail elements */
+    position: absolute;
+    height: 6px; width: 6px;
+    border-radius: 3px;
+    background: teal;
+    pointer-events: none; /* added so the dots never block clicks on links and buttons */
+    z-index: 99999;
+}
